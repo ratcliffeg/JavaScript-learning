@@ -93,105 +93,124 @@ function multiply(prod1, prod2) {
 // isShortsWeather(48) //false
 // isShortsWeather(75) //true
 
-// function isShortsWeather(temperature) {
-//     if(temperature >= 75) {
-//         return true;
-//     }    
-//     return false;
-// }
+```javascript
+function isShortsWeather(temperature) {
+    if(temperature >= 75) {
+        return true;
+    }    
+    return false;
+}
+```
 
 //**Coding Excercise 40**
 // Last Element Exercise
 // Please write a function called lastElement which accepts a single array argument.  The function should return the last element of the array (without removing the element).  If the array is empty, the function should return null.
-// lastElement([3,5,7]) //7
-// lastElement([1]) //1
-// lastElement([]) //null
-// function lastElement(arr) {
-//     if(arr.length === 0) {
-//         return null;
-//     }
-//     return arr[arr.length - 1];
-// }
+```javascript
+lastElement([3,5,7]) //7
+lastElement([1]) //1
+lastElement([]) //null
+function lastElement(arr) {
+    if(arr.length === 0) {
+        return null;
+    }
+    return arr[arr.length - 1];
+}
+```
 
 //**Coding Excercise 41**
-// // Capitalize Exercise
-// // Define a function called capitalize that accepts a string argument and returns a new string with the first letter capitalized (but the rest of the string unchanged).  For example:
+// Capitalize Exercise
+// Define a function called capitalize that accepts a string argument and returns a new string with the first letter capitalized (but the rest of the string unchanged).  For example:
 
-// // capitalize('eggplant') // "Eggplant"
-// // capitalize('pamplemousse') // "Pamplemousse"
-// // capitalize('squid') //"Squid"
-// // Hints:
+```javascript
+capitalize('eggplant') // "Eggplant"
+capitalize('pamplemousse') // "Pamplemousse"
+capitalize('squid') //"Squid" -->
+```
+Hints:
 
-// // Remember that strings are immutable, meaning that you cannot simply change the first letter in the original string.  You will need to make a new string that you return.
-// // Single out the first letter and capitalize it. (use a string method to help!)
-// // Add that first letter to the rest of the original string, sliced to omit the original first letter (use a string method to help!)
-// // For example: 'eggplant' becomes 'E' + 'ggplant'
+Remember that strings are immutable, meaning that you cannot simply change the first letter in the original string.  You will need to make a new string that you return.
+Single out the first letter and capitalize it. (use a string method to help!)
+Add that first letter to the rest of the original string, sliced to omit the original first letter (use a string method to help!)
+For example: 'eggplant' becomes 'E' + 'ggplant'
 
-// function capitalize(aWord) {
-//     let firstLetter = aWord[0].toUpperCase();
-//     let last = aWord.slice(1);
-//     return (firstLetter+last)
-// }
+```javascript
+function capitalize(aWord) {
+    let firstLetter = aWord[0].toUpperCase();
+    let last = aWord.slice(1);
+    return (firstLetter+last)
+}
+```
 
-//**Coding Excercise 42**
-// Sum Array Exercise
-// Write a function called sumArray which accepts a single argument: an array of numbers.  It should return the sum of all the numbers in the array.
-// sumArray([1,2,3]) // 6
-// sumArray([2,2,2,2]) // 8
-// sumArray([50,50,1]) // 101
-// Hints:
-// // You'll need a variable to keep track of the total.  It should start out as zero.
-// // Loop over the array and for each element, add it to the total variable.
-// // After you have added every number to total, return total.
-// function sumArray(numbers) {
-//     let total = 0;
-//     let scores = Object.values(numbers);
-//     for (let score of scores) {
-//         total += score;
-//     }
-// return total;
-// }
+**Coding Excercise 42**
+Sum Array Exercise
+Write a function called sumArray which accepts a single argument: an array of numbers.  It should return the sum of all the numbers in the array.
+```javascript
+sumArray([1,2,3]) // 6
+sumArray([2,2,2,2]) // 8
+sumArray([50,50,1]) // 101
+```
 
-//**Coding Excercise 43**
+Hints:
+You'll need a variable to keep track of the total.  It should start out as zero.
+Loop over the array and for each element, add it to the total variable.
+After you have added every number to total, return total.
 
-// Days Of The Week Exercise
-// Write a function called returnDay. This function takes in one parameter (an integer from 1-7) and returns the day of the week (1 is Monday, 2 is Tuesday, etc.).
-// If the input is not an integer, not a number, less than 1, or greater than 7, the function should return null.
-// In some countries Sunday is treated as the first day of the week, but for this exercise we will use Monday as the first day.
+```javascript
+function sumArray(numbers) {
+    let total = 0;
+    let scores = Object.values(numbers);
+    for (let score of scores) {
+        total += score;
+    }
+return total;
+}
+```
 
-// Hint: store the days of the week in an array, or use an object with numerical keys. When the function is called, plug the number into the array/object you've created to retrieve the corresponding day name and then return that value.
+**Coding Excercise 43**
 
-// returnDay(1) // "Monday"
-// returnDay(7) // "Sunday"
-// returnDay(4) // "Thursday"
-// returnDay(0) // null
+Days Of The Week Exercise
+Write a function called returnDay. This function takes in one parameter (an integer from 1-7) and returns the day of the week (1 is Monday, 2 is Tuesday, etc.).
+If the input is not an integer, not a number, less than 1, or greater than 7, the function should return null.
+In some countries Sunday is treated as the first day of the week, but for this exercise we will use Monday as the first day.
 
-// function returnDay(num) {
-// 	const days = [
-// 		"Monday",
-// 		"Tuesday",
-// 		"Wednesday",
-// 		"Thursday",
-// 		"Friday",
-// 		"Saturday",
-// 		"Sunday"
-// 	];
-// 	if (
-// 		typeof num !== 'number' ||
-// 		!Number.isInteger(num) ||
-// 		num < 1 ||
-// 		num > 7
-// 	) {
-// 		return null;
-// 	}
-// 	return days[num - 1];
-// }
+Hint: store the days of the week in an array, or use an object with numerical keys. When the function is called, plug the number into the array/object you've created to retrieve the corresponding day name and then return that value.
+
+```javascript
+returnDay(1) // "Monday"
+returnDay(7) // "Sunday"
+returnDay(4) // "Thursday"
+returnDay(0) // null
+```
+
+```javascript
+function returnDay(num) {
+	const days = [
+		"Monday",
+		"Tuesday",
+		"Wednesday",
+		"Thursday",
+		"Friday",
+		"Saturday",
+		"Sunday"
+	];
+	if (
+		typeof num !== 'number' ||
+		!Number.isInteger(num) ||
+		num < 1 ||
+		num > 7
+	) {
+		return null;
+	}
+	return days[num - 1];
+}
+```
 
 // DEFINE YOUR FUNCTION BELOW:
+```javascript
 function returnDay(day){
     const daysOfWeek = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
     if (day <= 0 || day > 7)
         return null;
     return daysOfWeek[day -1];    
 }
-
+```
